@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "JDTableViewController"
-  s.version      = "0.0.4"
+  s.version      = "0.0.5"
   s.summary      = "JDTableViewController"
   s.description  = <<-DESC
     JDTableViewController
@@ -16,7 +16,7 @@ Pod::Spec.new do |s|
     LICENSE
   }
   s.author       = { "Johannes Doerr" => "mail@johannesdoerr.de" }
-  s.source       = { :git => "https://github.com/johannesd/JDTableViewController.git" }
+  s.source       = { :git => "https://github.com/johannesd/JDTableViewController.git", :tag => "0.0.5" }
   s.platform     = :ios, '8.0'
   s.source_files  = '*.{h,m}'
 
@@ -26,4 +26,5 @@ Pod::Spec.new do |s|
   s.dependency 'JDCategories'
   s.dependency 'JDUIUpdates'
 
+  s.dependency 'BlocksKit'
 end

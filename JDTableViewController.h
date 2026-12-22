@@ -5,6 +5,7 @@
 //  Copyright (c) 2014 Johannes Dörr. All rights reserved.
 //
 
+#import <UIKit/UIKit.h>
 #import <JDUIUpdates/UITableViewController+JDUIUpdates.h>
 @class JDTableViewControllerModule;
 
