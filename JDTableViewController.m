@@ -152,7 +152,7 @@ NSIndexSet* JDRemovedSections(NSObject *self, NSMutableDictionary *currentSectio
 
 - (void)loadView
 {
-    UITableView *tableView = [[JDTableView alloc] initWithFrame:[[UIScreen mainScreen] applicationFrame] style:UITableViewStyleGrouped];
+    UITableView *tableView = [[JDTableView alloc] initWithFrame:[[UIScreen mainScreen] bounds] style:UITableViewStyleGrouped];
     tableView.autoresizingMask = UIViewAutoresizingFlexibleHeight | UIViewAutoresizingFlexibleWidth;
     tableView.delegate = self;
     tableView.dataSource = self;

@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "JDTableViewController"
-  s.version      = "0.0.3"
+  s.version      = "0.0.4"
   s.summary      = "JDTableViewController"
   s.description  = <<-DESC
     JDTableViewController
